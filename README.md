@@ -1,6 +1,8 @@
-# CP-CMKD
+# AAAI2027-CP-CMKD
 
 **Class-Preserving Cross-Modal Knowledge Distillation: Adaptive Calibration and Consensus Learning**
+
+**Accepted at AAAI 2027.**
 
 This repository contains the classification code for CREMA-D, AVE, Kinetics-Sounds and CrisisMMD. Each launcher trains two unimodal teachers in parallel, then trains both students together and evaluates a separate best checkpoint for each branch.
 
@@ -11,8 +13,8 @@ This repository contains the classification code for CREMA-D, AVE, Kinetics-Soun
 Use Linux, Bash and two visible NVIDIA GPUs. The reference setup uses PyTorch 2.7.1 with CUDA 12.6. Run the following commands from the same terminal.
 
 ```bash
-git clone https://github.com/shicaiwei123/CP-CMKD.git
-cd CP-CMKD
+git clone https://github.com/shicaiwei123/AAAI2027-CP-CMKD.git
+cd AAAI2027-CP-CMKD
 conda create -n cpcmkd python=3.12 -y
 conda activate cpcmkd
 python -m pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu126
