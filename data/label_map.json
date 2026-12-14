@@ -1,0 +1,22 @@
+{
+  "formal_variant": "agreed_label",
+  "formal_task": "humanitarian",
+  "agreed_label": {
+    "0": "rescue_volunteering_or_donation_effort",
+    "1": "not_humanitarian",
+    "2": "affected_individuals",
+    "3": "infrastructure_and_utility_damage",
+    "4": "other_relevant_information"
+  },
+  "all": {
+    "0": "affected_individuals",
+    "1": "infrastructure_and_utility_damage",
+    "2": "injured_or_dead_people",
+    "3": "missing_or_found_people",
+    "4": "rescue_volunteering_or_donation_effort",
+    "5": "vehicle_damage",
+    "6": "other_relevant_information",
+    "7": "not_humanitarian"
+  }
+}
+

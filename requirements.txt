@@ -1,0 +1,8 @@
+# Install torch and torchvision for your CUDA version first (see README).
+numpy
+pandas
+Pillow
+scipy
+librosa
+tqdm
+transformers==4.57.6

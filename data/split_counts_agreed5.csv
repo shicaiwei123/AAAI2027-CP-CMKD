@@ -1,0 +1,7 @@
+class_id,label,train,dev,test
+0,rescue_volunteering_or_donation_effort,912,149,126
+1,not_humanitarian,3252,521,504
+2,affected_individuals,71,9,9
+3,infrastructure_and_utility_damage,612,80,81
+4,other_relevant_information,1279,239,235
+
